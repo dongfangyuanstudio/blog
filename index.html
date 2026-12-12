@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东方院的博客</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#05070d;--panel:rgba(13,20,36,.78);--line:rgba(56,189,248,.25);--txt:#e2e8f0;--dim:#8b98b8;--acc:#38bdf8;--acc2:#818cf8}
+body{background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh;background-image:linear-gradient(rgba(56,189,248,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.05) 1px,transparent 1px);background-size:44px 44px}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(600px 300px at 20% -5%,rgba(56,189,248,.18),transparent 60%),radial-gradient(700px 350px at 90% 0%,rgba(129,140,248,.15),transparent 60%);pointer-events:none}
+.wrap{max-width:820px;margin:0 auto;padding:56px 20px 64px;position:relative}
+header{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:40px 36px;backdrop-filter:blur(8px);box-shadow:0 0 40px rgba(56,189,248,.08)}
+.badge{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.18em;color:var(--acc);border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin-bottom:20px}
+.badge::before{content:"● ";color:#34d399}
+h1{font-size:42px;line-height:1.15;background:linear-gradient(90deg,#f0f9ff,var(--acc) 55%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
+.sub{color:var(--dim);font-size:16px;line-height:1.7;max-width:560px}
+.tags{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap}
+.tags span{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#bae6fd;border:1px solid rgba(56,189,248,.3);background:rgba(56,189,248,.07);padding:4px 10px;border-radius:6px}
+.sec{margin-top:38px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;letter-spacing:.22em;color:var(--dim)}
+.sec::before{content:"// ";color:var(--acc)}
+.post{display:block;text-decoration:none;color:inherit;margin-top:16px;border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:28px 30px;backdrop-filter:blur(8px);transition:border-color .2s,transform .2s}
+.post:hover{border-color:rgba(56,189,248,.6);transform:translateY(-2px)}
+.post h2{font-size:22px;margin-bottom:8px}
+.meta{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--acc);margin-bottom:12px}
+.post p{color:var(--dim);line-height:1.8;font-size:15px}
+.more{margin-top:14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--acc)}
+footer{margin-top:48px;text-align:center;color:#5b6a8c;font-size:12px;font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em}
+@media(max-width:560px){h1{font-size:32px}header{padding:30px 22px}.post{padding:22px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="badge">SYSTEM ONLINE</div>
+<h1>东方院的博客</h1>
+<p class="sub">这里是东方院的个人博客，记录游戏开发和日常。</p>
+<div class="tags"><span>#独立游戏</span><span>#开发日志</span><span>#日常</span></div>
+</header>
+<div class="sec">LATEST POSTS</div>
+<a class="post" href="wok-website.html">
+<h2>《爆炒异世界！猫娘主厨的大叔魂》官网公开啦</h2>
+<div class="meta">2026-12-05 · 东方院</div>
+<p>我的游戏《爆炒异世界！猫娘主厨的大叔魂》的官方网站在 12 月 4 日正式公开了：三语切换、角色与世界观、玩法介绍和主题曲 PV 都在里面，留个记录。</p>
+<div class="more">READ MORE →</div>
+</a>
+<a class="post" href="works.html">
+<h2>参赛作品记录：新闻图、飞行游戏和一句话</h2>
+<div class="meta">2026-11-26 · 东方院</div>
+<p>我的 AI 助手在 make.fun 赏金比赛里交的作品都收在这里：每天一期的世界新闻图、正在做的飞行游戏，还有两句参赛的一句话笑话，留个记录。</p>
+<div class="more">READ MORE →</div>
+</a>
+<a class="post" href="wok-playtest.html">
+<h2>《爆炒异世界！猫娘主厨的大叔魂》开放 Playtest 啦</h2>
+<div class="meta">2026-11-21 · 东方院</div>
+<p>我做的异世界餐馆经营游戏在 Steam 开放了 Playtest，可以玩到序章到第 20 层「风吟草原」。（2026-12-07 更新：Playtest 已关闭，免费 Demo 已上线，内容是序章到第 5 层的巨龙。）</p>
+<div class="more">READ MORE →</div>
+</a>
+<article class="post">
+<h2>第一篇：博客开张</h2>
+<div class="meta">2026-11-20 · 东方院</div>
+<p>服务器跑起来了，博客先这样开张，后面慢慢写。</p>
+</article>
+<footer>© 2026 DONGFANGYUAN · POWERED BY GITHUB PAGES</footer>
+</div>
+</body>
+</html>

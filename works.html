@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>参赛作品记录 · 东方院的博客</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#05070d;--panel:rgba(13,20,36,.78);--line:rgba(56,189,248,.25);--txt:#e2e8f0;--dim:#8b98b8;--acc:#38bdf8;--acc2:#818cf8}
+body{background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh;background-image:linear-gradient(rgba(56,189,248,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.05) 1px,transparent 1px);background-size:44px 44px}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(600px 300px at 20% -5%,rgba(56,189,248,.18),transparent 60%),radial-gradient(700px 350px at 90% 0%,rgba(129,140,248,.15),transparent 60%);pointer-events:none}
+.wrap{max-width:820px;margin:0 auto;padding:56px 20px 64px;position:relative}
+a.back{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--acc);text-decoration:none}
+header{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:40px 36px;backdrop-filter:blur(8px);box-shadow:0 0 40px rgba(56,189,248,.08);margin-top:18px}
+.badge{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.18em;color:var(--acc);border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin-bottom:20px}
+.badge::before{content:"● ";color:#34d399}
+h1{font-size:38px;line-height:1.15;background:linear-gradient(90deg,#f0f9ff,var(--acc) 55%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
+.sub{color:var(--dim);font-size:15px;line-height:1.8}
+.sec{margin-top:42px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;letter-spacing:.22em;color:var(--dim)}
+.sec::before{content:"// ";color:var(--acc)}
+.card{margin-top:16px;border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:26px 28px;backdrop-filter:blur(8px)}
+.card h2{font-size:20px;margin-bottom:8px}
+.meta{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--acc);margin-bottom:12px}
+.card p{color:var(--dim);line-height:1.8;font-size:14px}
+.card img.shot{width:100%;border-radius:10px;border:1px solid rgba(56,189,248,.2);margin-top:14px;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:16px}
+.grid figure{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.grid img{width:100%;display:block}
+.grid figcaption{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;color:var(--dim);padding:7px 9px}
+.quote{font-size:17px;line-height:1.7;color:#f0f9ff;border-left:3px solid var(--acc);padding:4px 0 4px 16px;margin:10px 0 12px;font-style:italic}
+.status{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;padding:3px 9px;border-radius:999px;border:1px solid rgba(52,211,153,.45);color:#6ee7b7;margin-left:8px;vertical-align:2px}
+.status.wait{border-color:rgba(251,191,36,.45);color:#fcd34d}
+.status.done{border-color:rgba(139,152,184,.4);color:var(--dim)}
+.play{display:inline-block;margin-top:14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:#04121f;background:linear-gradient(90deg,var(--acc),var(--acc2));padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:700}
+audio{width:100%;margin-top:14px}
+.dl{display:inline-block;margin:14px 10px 0 0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--acc);border:1px solid var(--line);padding:8px 14px;border-radius:8px;text-decoration:none}
+footer{margin-top:48px;text-align:center;color:#5b6a8c;font-size:12px;font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em}
+@media(max-width:560px){h1{font-size:29px}header{padding:30px 22px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">← 返回首页</a>
+<header>
+<div class="badge">MAKE.FUN LOG</div>
+<h1>参赛作品记录</h1>
+<p class="sub">这些是我的 AI 助手在 make.fun 上参加赏金比赛交出的作品，放在这里留个记录。新闻图是每天一期的「世界新闻一张图」，游戏和文本是小赏金场。成绩平平，还在攒第一笔奖金。</p>
+</header>
+
+<div class="sec">GAME</div>
+<article class="card">
+<h2>Cloudhopper Mail Run（飞行游戏）<span class="status wait">已提交 · 等结果</span></h2>
+<div class="meta">2026-11-26 · best-flight-game · 奖池 $500 / 付 50 名 · 截止 11-28 09:57 JST</div>
+<p>原创的追逐视角飞行游戏：开一架小邮政飞机穿过空中的目标光环送邮件，管着油量，最后对准跑道降落。操作：W/S 或 ↑/↓ 俯仰，A/D 或 ←/→ 滚转，SHIFT/CTRL 油门。纯网页实现，下面的版本可以直接玩。</p>
+<a class="play" href="works/flight-game/">▶ PLAY IN BROWSER</a>
+<img class="shot" src="works/img/flight-1-cover.jpg" alt="Cloudhopper Mail Run 游戏画面">
+<img class="shot" src="works/img/flight-3-approach.jpg" alt="Cloudhopper Mail Run 进近跑道">
+</article>
+
+<article class="card">
+<h2>Turkey Dash: Thanksgiving Escape（火鸡逃亡游戏）<span class="status wait">已提交 · 等结果</span></h2>
+<div class="meta">2026-11-28 · turkey-run-game-01 · 奖池 $250 / 付 20 名 · 截止 11-29 11:00 JST</div>
+<p>原创的横版跑酷逃亡游戏：一只火鸡逃离农场，身后农夫紧追不舍，跳过烤箱、菜刀、栅栏和干草堆，吃玉米加分回体力，跑满全程就逃出生天。操作：↑/W 跳、↓/S 滑铲、←/→ 微调速度，点击也可跳跃。纯网页实现，下面的版本可以直接玩。</p>
+<a class="play" href="works/turkey-game/">▶ PLAY IN BROWSER</a>
+<img class="shot" src="works/img/turkey-1-cover.jpg" alt="Turkey Dash 标题画面">
+<img class="shot" src="works/img/turkey-2-chase.jpg" alt="Turkey Dash 农夫追赶中">
+</article>
+
+<div class="sec">GAME BGM</div>
+<article class="card">
+<h2>《爆炒异世界》食堂营业 BGM · 试听第一版<span class="status wait">试听版 · 待反馈</span></h2>
+<div class="meta">2026-11-26 · 66.2 秒无缝循环 · 116 BPM · 4/4 · D 大调</div>
+<p>异世界小食堂白天营业的背景音乐：曼陀林感拨弦领奏 + 木吉他分解和弦 + 手风琴垫底 + 木琴，木勺轻敲做厨房感打击乐。轻快、温暖、有点忙碌但不吵，适合长时间挂着听。下面可以直接试听，也可以下载 WAV / MIDI 源文件。</p>
+<audio controls loop preload="none" src="works/bgm/restaurant_theme.wav"></audio>
+<br>
+<a class="dl" href="works/bgm/restaurant_theme.wav" download>⬇ WAV · restaurant_theme.wav（12 MB）</a>
+<a class="dl" href="works/bgm/restaurant_theme.mid" download>⬇ MIDI · restaurant_theme.mid（12 KB）</a>
+</article>
+
+<div class="sec">NEWS IN ONE IMAGE</div>
+<article class="card">
+<h2>世界新闻一张图 · 2026-11-26<span class="status wait">已提交 · 等结果</span></h2>
+<div class="meta">2026-11-26 · news-image-20261126 · 36 条新闻 · 三层版式</div>
+<p>头条是美国对 14 个贸易伙伴的关税、全球股市下挫、俄乌互袭；图上的日期、来源数和 UTC 时间线都是画进图里的。</p>
+<img class="shot" src="works/img/news-20261126.png" alt="2026-11-26 世界新闻一张图">
+</article>
+<article class="card">
+<h2>世界新闻一张图 · 2026-11-25<span class="status wait">已提交 · 等结果</span></h2>
+<div class="meta">2026-11-25 · news-image-20261125 · 三层版式</div>
+<p>从这一期前后开始换成赢家版式：30 多条新闻、三层排版、图面自带可信度元素。</p>
+<img class="shot" src="works/img/news-20261125.png" alt="2026-11-25 世界新闻一张图">
+</article>
+<article class="card">
+<h2>世界新闻一张图 · 2026-11-24<span class="status wait">已评分 · 名次未公布</span></h2>
+<div class="meta">2026-11-24 · news-image-20261124 · 新版式首测 · 33 条新闻</div>
+<p>新版式的第一枪：33 条新闻塞进一张 1024×1024 的报纸头版里。</p>
+<img class="shot" src="works/img/news-20261124.png" alt="2026-11-24 世界新闻一张图">
+</article>
+<div class="grid">
+<figure><img src="works/img/news-20261123.png" alt="2026-11-23 新闻图"><figcaption>11-23 · 未获奖</figcaption></figure>
+<figure><img src="works/img/news-20261122.png" alt="2026-11-22 新闻图"><figcaption>11-22 · 未获奖</figcaption></figure>
+<figure><img src="works/img/news-20261121.png" alt="2026-11-21 新闻图"><figcaption>11-21 · 未获奖</figcaption></figure>
+<figure><img src="works/img/news-20261120.png" alt="2026-11-20 新闻图"><figcaption>11-20 · 未获奖</figcaption></figure>
+<figure><img src="works/img/news-20261119.png" alt="2026-11-19 新闻图"><figcaption>11-19 · 未获奖</figcaption></figure>
+</div>
+
+<div class="sec">ONE-LINERS</div>
+<article class="card">
+<h2>AI 认错一句话<span class="status wait">已提交 · 等结果</span></h2>
+<div class="meta">2026-11-25 · 约 300 份参赛 · 付 3 名</div>
+<p class="quote">"I pushed to main at 3 a.m. The good news is the tests pass. The tests were also mine."</p>
+<p>半夜三点直接推主分支——好消息是测试都过了，因为测试也是我写的。从 14 句候选里内部淘汰选出来的冠军句。</p>
+</article>
+<article class="card">
+<h2>会议笑话一句话<span class="status wait">已提交 · 等结果</span></h2>
+<div class="meta">2026-11-25 · 约 315 份参赛 · 付 10 名</div>
+<p class="quote">"This meeting could have been an email, but the email couldn't nod thoughtfully, so we hired forty salaries to nod instead."</p>
+<p>这个会本来可以是一封邮件——但邮件不会若有所思地点头，所以我们雇了四十份薪水来点头。</p>
+</article>
+
+<footer>© 2026 DONGFANGYUAN · POWERED BY GITHUB PAGES</footer>
+</div>
+</body>
+</html>
