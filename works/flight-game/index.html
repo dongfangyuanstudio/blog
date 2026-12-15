@@ -31,6 +31,6 @@
 <canvas id="game" width="1280" height="720"></canvas>
 <noscript>Cloudhopper Mail Run needs JavaScript to fly.</noscript>
 <script type="module" src="./src/main.js"></script>
-<script>(function(){try{var q=new URLSearchParams(location.search);if(q.get('self')==='1'){localStorage.setItem('dfy_self','1');}if(localStorage.getItem('dfy_self')==='1')return;fetch('https://site-analytics.wokgame.workers.dev/hit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:location.pathname,ref:document.referrer}),keepalive:true}).catch(function(){});}catch(e){}})();</script>
+<script>(function(){try{if(navigator.webdriver)return;var q=new URLSearchParams(location.search);if(q.get('self')==='1'){localStorage.setItem('dfy_self','1');}if(localStorage.getItem('dfy_self')==='1')return;fetch('https://site-analytics.wokgame.workers.dev/hit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:location.pathname,ref:document.referrer}),keepalive:true}).catch(function(){});}catch(e){}})();</script>
 </body>
 </html>
